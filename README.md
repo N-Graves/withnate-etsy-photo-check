@@ -1,5 +1,7 @@
 # withnate-etsy-photo-check
 
+[![CI](https://github.com/N-Graves/withnate-etsy-photo-check/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-etsy-photo-check/actions/workflows/ci.yml)
+
 Drop in an Etsy listing photo and see:
 
 - **Whether it is big enough.** Etsy recommends at least 2000 pixels on the shortest side so buyers
